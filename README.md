@@ -33,22 +33,13 @@
 
 ---
 
-## 💻 Projects
+## 🔬 Research & Projects
 
-🎬 **[Multimodal AI Video Search Engine](https://github.com/dhruvidronawat1-bot/YOUR-REPO-NAME)**
-A Python application using local media workflows (FFmpeg) and cloud AI (`gemini-2.5-flash`) to extract video audio, map speech to structured JSON time-stamps, and instantly play video files at precise searched query positions.
-
-🔍 **[Lost & Found Web App](https://github.com/dhruvidronawat1-bot/YOUR-REPO-NAME)**
-Website for reporting and finding lost items.
-
-📊 **[Sorting Visualizer](https://github.com/dhruvidronawat1-bot/YOUR-REPO-NAME)**
-Visualizes sorting algorithms with animations.
-
-🤖 **[Digit Recognition CNN](https://github.com/dhruvidronawat1-bot/YOUR-REPO-NAME)**
-AI model that recognizes handwritten digits using Convolutional Neural Networks.
-
-🛠️ **[FixIt](https://github.com/dhruvidronawat1-bot/YOUR-REPO-NAME)** 
-Service platform connecting users with repair and maintenance solutions.
+- 📡 [6G Handover Pre-Authentication Simulation](https://github.com/dhruvidronawat1-bot/6g-handover-preauth-simulation): Python/Streamlit simulation comparing core-network re-authentication with local MEC pre-authentication for 6G vehicle handovers.
+- 🎬 [Video Search AI](https://github.com/dhruvidronawat1-bot/video-search-ai): extracts video audio, maps speech to timestamped JSON using FFmpeg and Gemini, and jumps to the searched moment.
+- 🤖 [Digit Recognition CNN](https://github.com/dhruvidronawat1-bot/digit-recognition-cnn): handwritten digit classifier built with TensorFlow/Keras on MNIST.
+- 🛠️ [FIXIT](https://github.com/AfrinSAnish/fixit_reboot): civic platform that classifies and prioritizes local complaints, with a 5 km heatmap (frontend by me).
+- 🔍 [Lost & Found Web App](https://github.com/dhruvidronawat1-bot/Lost-and-found-webapp): website for reporting and finding lost items.
 
 ---
 
